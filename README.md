@@ -1,11 +1,10 @@
-<!-- ====================== HEADER ====================== -->
-<div align="center">
+<div align="center" style="background-color:#0d1117; color:#c9d1d9; padding:24px; border-radius:8px; border:1px solid #30363d; font-family:'Fira Code', Consolas, monospace;">
 
 # Mansouri Youssef
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=520&lines=Full-Stack+Engineer;DevOps;Content+Creator;Building+scalable+web+platforms)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=540&color=00FF9D&lines=%24+whoami+-%3E+Full-Stack+Engineer;%24+cat+role.txt+-%3E+DevOps;%24+echo+%24ROLE+-%3E+Content+Creator;%24+./build+--mode%3Dproduction)](https://git.io/typing-svg)
 
-<img src="https://img.shields.io/badge/-Building%20scalable%20web%20platforms%20with%20clean%20architecture-0d1117?style=flat-square&labelColor=0d1117&color=6366f1" alt="tagline"/>
+<img src="https://img.shields.io/badge/-Building%20scalable%20web%20platforms%20with%20clean%20architecture-0d1117?style=flat-square&labelColor=0d1117&color=00ff9d" alt="tagline"/>
 
 <br/>
 
@@ -17,8 +16,9 @@
 
 </div>
 
-<!-- ====================== ABOUT ====================== -->
-## About Me
+---
+
+### `$ cat ~/about.ts`
 
 ```ts
 const youssef = {
@@ -32,41 +32,41 @@ const youssef = {
 };
 ```
 
-- Maintainer of [**awesome-hidden-gems**](https://github.com/mn-youssef/awesome-hidden-gems) and [**security-skills**](https://github.com/mn-youssef/security-skills).
-- I share what I learn on YouTube [**@tensorcode**](https://www.youtube.com/@tensorcode).
-- Ask me about **TypeScript, Node.js, React, Next.js & DevOps**.
+- `$ echo $LEARNING` -> I share what I learn on YouTube [**@tensorcode**](https://www.youtube.com/@tensorcode).
+- `$ man skills` -> Ask me about **TypeScript, Node.js, React, Next.js & DevOps**.
 
-<!-- ====================== TECH STACK ====================== -->
-## Tech Stack
+---
 
-<table align="left">
+### `$ ls -la ~/stack`
+
+<table align="left" style="background-color:#0d1117; color:#c9d1d9; border:1px solid #30363d; border-collapse:collapse; font-family:'Fira Code', Consolas, monospace;">
   <tr>
-    <td align="center" width="120"><b>Languages</b></td>
-    <td align="left">
+    <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Languages</b></td>
+    <td align="left" style="border:1px solid #30363d;">
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,python&theme=dark" alt="languages"/></a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="120"><b>Frontend</b></td>
-    <td align="left">
+    <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Frontend</b></td>
+    <td align="left" style="border:1px solid #30363d;">
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,remix,astro,tailwind&theme=dark" alt="frontend"/></a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="120"><b>Backend</b></td>
-    <td align="left">
+    <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Backend</b></td>
+    <td align="left" style="border:1px solid #30363d;">
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,bun,nestjs,express,prisma&theme=dark" alt="backend"/></a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="120"><b>Databases</b></td>
-    <td align="left">
+    <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Databases</b></td>
+    <td align="left" style="border:1px solid #30363d;">
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" alt="databases"/></a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="120"><b>AI / LLMs</b></td>
-    <td align="left">
+    <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ AI / LLMs</b></td>
+    <td align="left" style="border:1px solid #30363d;">
       <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" height="28"/>
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" height="28"/>
       <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" height="28"/>
@@ -75,8 +75,8 @@ const youssef = {
     </td>
   </tr>
   <tr>
-    <td align="center" width="120"><b>DevOps</b></td>
-    <td align="left">
+    <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ DevOps</b></td>
+    <td align="left" style="border:1px solid #30363d;">
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,githubactions,gitlab,linux,git&theme=dark" alt="devops"/></a>
     </td>
   </tr>
@@ -84,8 +84,9 @@ const youssef = {
 
 <br clear="all"/>
 
-<!-- ====================== PROJECTS ====================== -->
-## Featured Projects
+---
+
+### `$ git log --oneline -n 1`
 
 ```bash
 $ git log --author="youssef" --oneline --shortstat
@@ -98,8 +99,9 @@ $ git log --author="youssef" --oneline --shortstat
 
 </div>
 
-<!-- ====================== STATS ====================== -->
-## GitHub Stats
+---
+
+### `$ sqlite3 stats.db`
 
 ```sql
 SELECT focus, commits, coffee
@@ -111,12 +113,13 @@ ORDER  BY consistency DESC;
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=youssef-of-web&theme=tokyonight&hide_border=true&background=0d1117&ring=6366f1&fire=06b6d4&currStreakLabel=6366f1" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=youssef-of-web&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff9d&fire=06b6d4&currStreakLabel=00ff9d" alt="streak"/>
 
 </div>
 
-<!-- ====================== CONTRIBUTIONS ====================== -->
-## Contribution Graph
+---
+
+### `$ tail -f ~/contributions.log`
 
 <div align="center">
 
@@ -128,7 +131,8 @@ ORDER  BY consistency DESC;
 
 </div>
 
-<!-- ====================== QUOTE ====================== -->
+---
+
 <div align="center">
 
 <picture>
@@ -139,8 +143,9 @@ ORDER  BY consistency DESC;
 
 </div>
 
-<!-- ====================== FOOTER ====================== -->
-## Let's Connect
+---
+
+### `$ ./connect.sh`
 
 ```bash
 $ echo "Let's build something great together"
@@ -156,6 +161,6 @@ If you like my work, consider following and dropping a star on the projects you 
 <a href="https://www.youtube.com/@tensorcode"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://medium.com/@youssef-of-web"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:6366f1&height=120&section=footer" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,100:06b6d4&height=120&section=footer" alt="footer"/>
 
 </div>
