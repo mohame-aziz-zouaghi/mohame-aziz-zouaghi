@@ -29,7 +29,6 @@ const Mohamed = {
 };
 ```
 
-- `$ echo $LEARNING` -> I share what I learn on YouTube [**@tensorcode**](https://www.youtube.com/@tensorcode).
 - `$ man skills` -> Ask me about **TypeScript, Node.js, React, Next.js & Redis**.
 
 ---
