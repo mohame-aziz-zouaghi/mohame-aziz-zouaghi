@@ -1,26 +1,29 @@
 # Mansouri Youssef
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=500&lines=Full-Stack+Engineer;DevOps+%26+Cloud;Building+scalable+web+platforms)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&width=480&lines=Full-Stack+Engineer;Open+Source+Maintainer;DevOps+Enthusiast)](https://git.io/typing-svg)
 
-**Full-Stack Engineer** based in Tunisia. I build production web platforms with TypeScript, Node.js, React, and Next.js.
+I build open-source tools and web platforms. Most of my public work is developer tooling and data APIs.
 
-**Currently:** Shipping side projects and maintaining open-source tools.
-**Previously:** Built event management and insurance platforms with Spring Boot + Angular.
+## Projects
 
-## Featured Work
+**state-municipality-tunisia** — Open dataset of Tunisian states and municipalities. Start here if you need reliable Tunisian location data.
+`TypeScript` · [Repo](https://github.com/youssef-of-web/state-municipality-tunisia)
 
-- **[state-municipality-tunisia](https://github.com/youssef-of-web/state-municipality-tunisia)** — Open dataset of Tunisian states and municipalities. Used by developers building location-aware apps.
-- **[tn-municipality-api](https://github.com/youssef-of-web/tn-municipality-api)** — REST API for Tunisian municipality data.
-- **[awesome-hidden-gems](https://github.com/youssef-of-web/awesome-hidden-gems)** — Underrated open-source tools that professionals actually use.
+**tn-municipality-api** — REST API serving Tunisian municipality data. Built for developers who need location lookups without scraping.
+`Node.js` · [Repo](https://github.com/youssef-of-web/tn-municipality-api)
 
-## Stack
+**awesome-hidden-gems** — Curated list of underrated open-source tools. For developers tired of the same 10 recommendations.
+`Markdown` · [Repo](https://github.com/youssef-of-web/awesome-hidden-gems)
 
-**Languages:** TypeScript, JavaScript, Python
-**Frontend:** React, Next.js, Tailwind CSS
-**Backend:** Node.js, NestJS, Express, Prisma
-**Data:** PostgreSQL, MongoDB, Redis
-**DevOps:** Docker, GitHub Actions, Linux
+**quran-lake** — Modern Quranic content platform. For readers who want a clean, fast reading experience.
+`Next.js` · [Repo](https://github.com/youssef-of-web/quran-lake)
 
-## Connect
+## Status
 
-[LinkedIn](https://www.linkedin.com/in/mansouri-youssef) · [YouTube @tensorcode](https://www.youtube.com/@tensorcode) · [Medium](https://medium.com/@youssef-of-web) · [Email](mailto:contact@example.com)
+- **Maintained:** state-municipality-tunisia, tn-municipality-api
+- **Seeking contributors:** awesome-hidden-gems
+- **Feature-frozen:** quran-lake (v1 stable)
+
+## Contact
+
+Bug reports → open an issue. Collaborations → [LinkedIn](https://www.linkedin.com/in/mansouri-youssef). Content → [YouTube @tensorcode](https://www.youtube.com/@tensorcode).
