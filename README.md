@@ -2,7 +2,7 @@
 
 # Zouaghi Mohamed Aziz
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=540&color=00FF9D&lines=%24+whoami+-%3E+Full-Stack+Engineer;%24+cat+role.txt+-%3E+Developer;%24+echo+%24ROLE+-%3E+Fast+Learner;%24+./build+--mode%3Dproduction)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=540&color=00FF9D&lines=%24+whoami+-%3E+Full-Stack+Engineer;%24+cat+role.txt+-%3E+Developer;%24+echo+%24Skill+-%3E+Fast+Learner;%24+./build+--mode%3Dproduction)](https://git.io/typing-svg)
 
 <img src="https://img.shields.io/badge/-Building%20scalable%20web%20platforms%20with%20clean%20architecture-0d1117?style=flat-square&labelColor=0d1117&color=00ff9d" alt="tagline"/>
 
