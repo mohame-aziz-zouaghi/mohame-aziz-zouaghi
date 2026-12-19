@@ -45,35 +45,32 @@ const Mohamed = {
   <tr>
     <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Frontend</b></td>
     <td align="left" style="border:1px solid #30363d;">
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,remix,astro,tailwind&theme=dark" alt="frontend"/></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind&theme=dark" alt="frontend"/></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Backend</b></td>
     <td align="left" style="border:1px solid #30363d;">
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,bun,nestjs,express,prisma&theme=dark" alt="backend"/></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python&theme=dark" alt="backend"/></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Databases</b></td>
     <td align="left" style="border:1px solid #30363d;">
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" alt="databases"/></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redisdynamodb&theme=dark" alt="databases"/></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ AI / LLMs</b></td>
     <td align="left" style="border:1px solid #30363d;">
       <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" height="28"/>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" height="28"/>
-      <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" height="28"/>
       <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" height="28"/>
-      <img src="https://img.shields.io/badge/Chroma-FC6363?style=flat-square&logo=chromadb&logoColor=white" alt="ChromaDB" height="28"/>
     </td>
   </tr>
   <tr>
     <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ DevOps</b></td>
     <td align="left" style="border:1px solid #30363d;">
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,githubactions,gitlab,linux,git&theme=dark" alt="devops"/></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,githubactions,gitlab,linux,git,kubernetes&theme=dark" alt="devops"/></a>
     </td>
   </tr>
 </table>
