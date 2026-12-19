@@ -51,13 +51,13 @@ const Mohamed = {
   <tr>
     <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Backend</b></td>
     <td align="left" style="border:1px solid #30363d;">
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python&theme=dark" alt="backend"/></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python,fastapi&theme=dark" alt="backend"/></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="120" style="border:1px solid #30363d; color:#00ff9d;"><b>$ Databases</b></td>
     <td align="left" style="border:1px solid #30363d;">
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redisdynamodb&theme=dark" alt="databases"/></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,dynamodb&theme=dark" alt="databases"/></a>
     </td>
   </tr>
   <tr>
