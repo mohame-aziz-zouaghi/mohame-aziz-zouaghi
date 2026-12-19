@@ -150,7 +150,7 @@ $ whoami
 
 If you like my work, consider following and dropping a star on the projects you find useful!
 
-<a href="https://www.linkedin.com/in/mansouri-youssef"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/mohamed-aziz-zouaghi-8b38b8371/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,100:06b6d4&height=120&section=footer" alt="footer"/>
 
