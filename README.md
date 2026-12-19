@@ -1,17 +1,15 @@
 <div align="center" style="background-color:#0d1117; color:#c9d1d9; padding:24px; border-radius:8px; border:1px solid #30363d; font-family:'Fira Code', Consolas, monospace;">
 
-# Mansouri Youssef
+# Zouaghi Mohamed Aziz
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=540&color=00FF9D&lines=%24+whoami+-%3E+Full-Stack+Engineer;%24+cat+role.txt+-%3E+DevOps;%24+echo+%24ROLE+-%3E+Content+Creator;%24+./build+--mode%3Dproduction)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=540&color=00FF9D&lines=%24+whoami+-%3E+Full-Stack+Engineer;%24+cat+role.txt+-%3E+Developer;%24+echo+%24ROLE+-%3E+Content+Creator;%24+./build+--mode%3Dproduction)](https://git.io/typing-svg)
 
 <img src="https://img.shields.io/badge/-Building%20scalable%20web%20platforms%20with%20clean%20architecture-0d1117?style=flat-square&labelColor=0d1117&color=00ff9d" alt="tagline"/>
 
 <br/>
 
 <p>
-  <a href="https://www.linkedin.com/in/mansouri-youssef"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.youtube.com/@tensorcode"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://medium.com/@youssef-of-web"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://www.linkedin.com/in/mohamed-aziz-zouaghi-8b38b8371/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 </div>
@@ -21,19 +19,18 @@
 ### `$ cat ~/about.ts`
 
 ```ts
-const youssef = {
+const Mohamed = {
   role:      "Full-Stack Engineer",
   location:  "Tunisia",
   focus:     ["Scalable web platforms", "Clean architecture", "Production-ready code"],
-  loves:     ["DevOps", "AI", "Open Source", "Creating content"],
-  creating:  "Dev tutorials & deep-dives on YouTube @tensorcode",
-  currently: "Shipping side projects & curating open-source gems",
+  loves:     ["DevOps", "AI", "Open Source", "System Design"],
+  currently: "Shipping side projects",
   motto:     "Build it clean, ship it fast, scale it right.",
 };
 ```
 
 - `$ echo $LEARNING` -> I share what I learn on YouTube [**@tensorcode**](https://www.youtube.com/@tensorcode).
-- `$ man skills` -> Ask me about **TypeScript, Node.js, React, Next.js & DevOps**.
+- `$ man skills` -> Ask me about **TypeScript, Node.js, React, Next.js & Redis**.
 
 ---
 
